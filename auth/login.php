@@ -39,28 +39,56 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Login - BSDC To-Do List</title>
+
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Teachers:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="/bsdc-to-do-list/assets/css/style.css">
+        
+
+
     </head>
 
     <body>
-        <h1>Login</h1>
-        <?php if (!empty($error)) : ?>
-            <p><?php echo htmlspecialchars($error); ?></p>
-        <?php endif; ?>
+        <main class = "login-content">
 
-        <?php if (!empty($success)) : ?>
-            <p><?php echo htmlspecialchars($success); ?></p>
-        <?php endif; ?>
+            <section class = "login-welcome">
+                <h1>Login</h1>
+                <?php if (!empty($error)) : ?>
+                    <p><?php echo htmlspecialchars($error); ?></p>
+                <?php endif; ?>
 
-        <form action = "" method = "POST">
-            <label for = "email">Email Address</label>
-            <input type = "email" id = "email" name = "email" required>
+                <?php if (!empty($success)) : ?>
+                    <p><?php echo htmlspecialchars($success); ?></p>
+                <?php endif; ?>
+            
+            
+            
+                <div class = "login-input">
 
-            <label for = "password">Password</label>
-            <input type = "password" id = "password" name = "password" required>
+                
+                    <form action = "" method = "POST">  
+                        <label for = "email">Email Address</label>
+                        <input type = "email" id = "email" name = "email" required>
+                    
 
-            <button type = "submit">Login</button>
+                        <label for = "password">Password</label>
+                        <input type = "password" id = "password" name = "password" required>
 
-        </form>
-        <p>Don't have an account? <a href = "register.php">Register here</a>.</p>
+                        <button type = "submit">Login</button>
+
+                    </form>
+                </div>
+                
+                <p>Don't have an account? <a href = "register.php">Register here</a>.</p>
+                <h3> *this is a temporary layout </h3>
+            </section>
+            <section class = "login-banner">
+                
+                <!-- <p>test<p> -->
+            </section>
+        </main>
     </body>
 </html>

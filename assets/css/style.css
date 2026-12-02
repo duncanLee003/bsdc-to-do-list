@@ -12,6 +12,8 @@ body {
 }
 
 
+
+
 /* sidebar  */
 
 .sidebar {
@@ -158,6 +160,38 @@ body {
     margin-top: 0;
 
 }
+
+/*temp*/
+.login-welcome {
+    margin-left: 250px;
+    padding: 30px;
+    min-height: 100vh;
+
+
+}
+
+
+.register-content {
+    margin-left: 250px;
+    padding: 30px;
+    min-height: 100vh;
+
+}
+
+/* login page 
+.login-content {
+    padding: 30px;
+    min-height: 100vh;
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+}
+
+.login-banner {
+    background-color: #268bcd
+}
+
+*/
 
 /* mobile layouts */
 
