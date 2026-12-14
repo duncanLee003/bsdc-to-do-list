@@ -53,8 +53,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     <body>
         <main class = "login-content">
+ 
 
             <section class = "login-welcome">
+                <div class = "college-logo">
+                    <img src = "/bsdc-to-do-list/assets/img/bsdc-logo.png" alt = "BSDC Logo">
+                </div>
+                
+                
                 <h1>Login</h1>
                 <?php if (!empty($error)) : ?>
                     <p><?php echo htmlspecialchars($error); ?></p>
@@ -64,7 +70,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     <p><?php echo htmlspecialchars($success); ?></p>
                 <?php endif; ?>
             
-            
+                <section class = "login-desc">
+                    <p>Loren ipsumlorem ipsum dolor sit amet consectetur adipiscing elit culpa adipiscing velit officia cumque quod in non pariatur.</p>
+                </section>
+                
             
                 <div class = "login-input">
 
@@ -73,17 +82,21 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                         <label for = "email">Email Address</label>
                         <input type = "email" id = "email" name = "email" required>
                     
-
                         <label for = "password">Password</label>
                         <input type = "password" id = "password" name = "password" required>
+                            
+                        <p>Forgot password?</p>
 
-                        <button type = "submit">Login</button>
+                        <div class = "login-button">
+                            <button type = "submit">Login</button>
+                        </div>
+                        
 
                     </form>
                 </div>
                 
                 <p>Don't have an account? <a href = "register.php">Register here</a>.</p>
-                <h3> *this is a temporary layout </h3>
+
             </section>
             <section class = "login-banner">
                 
