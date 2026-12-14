@@ -1,11 +1,5 @@
 <?php 
-session_start();
-
-if (!isset($_SESSION['user_ID'])) {
-    header("Location: /bsdc-to-do-list/auth/login.php");
-    exit();
-}
-
+require_once 'auth/a_check.php';
 
 // set current page
 $currentPage = $currentPage ?? 'home'; 
@@ -13,6 +7,10 @@ $currentPage = $currentPage ?? 'home';
 // set header info
 $pageTitle = "Home";
 $pageDesc = "Welcome";
+
+
+
+
 ?>
 
 <!DOCTYPE html>

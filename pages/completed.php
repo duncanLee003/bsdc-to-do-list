@@ -1,4 +1,6 @@
 <?php
+require_once '../auth/a_check.php';
+
 // sets current page
 $currentPage = 'completed';
 

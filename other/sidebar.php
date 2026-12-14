@@ -113,6 +113,11 @@
             <span>O</span> Support
         </a>
 
+
+        <a href="/bsdc-to-do-list/auth/logout.php">
+            Logout
+        </a>
+
     </nav>
 
  

@@ -161,7 +161,55 @@ body {
 
 }
 
-/*temp*/
+
+
+
+.login-content{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 100vh;
+    background-color: #f5f8fd;
+}
+
+.login-welcome {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    margin: 0;
+}
+
+.login-welcome h1 {
+    color: #3a4a6b;
+    font-size: 36px;
+    margin-bottom: 10px;
+
+}
+
+.login-welcome > p {
+    color: #8491aa;
+    font-size: 15px;
+}
+
+.login-input form{
+    display: flex;
+    flex-direction: column;
+
+}
+
+.login-input label {
+    color: #3a4a6b;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 8px;
+
+
+}
+
+
+
+/*temp ------------------
 .login-welcome {
     margin-left: 250px;
     padding: 30px;
@@ -178,7 +226,7 @@ body {
 
 }
 
-/* login page 
+ login page 
 .login-content {
     padding: 30px;
     min-height: 100vh;
