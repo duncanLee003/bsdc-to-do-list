@@ -1,11 +1,11 @@
 <?php 
 session_start(); 
 require_once '../database.php'; //adds database file to this
-$error = '';        //empty variables to be reused
+$error = '';        
 $success = '';
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-    $first_Name = trim($_POST['first_Name']);   //trim removes spaces if any
+    $first_Name = trim($_POST['first_Name']);   //trim removes spaces 
     $last_Name = trim($_POST['last_Name']);
     $email = trim($_POST['email']); 
     $password = $_POST['password'];
@@ -56,38 +56,57 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
 <body>
     <main class = "register-content">
+        
+        <section class = "register-welcome">
+            <div class = "college-logo">
+                <img src = "/bsdc-to-do-list/assets/img/bsdc-logo.png" alt = "BSDC Logo">
+            </div>
+        
+            <h1>Create an Account</h1>
 
-    
-        <h1>Create an Account</h1>
+            <?php if (!empty($error)) : ?>
+                <p><?php echo htmlspecialchars($error); ?></p>
+            <?php endif; ?>
 
-        <?php if (!empty($error)) : ?>
-            <p><?php echo htmlspecialchars($error); ?></p>
-        <?php endif; ?>
+            <?php if (!empty($success)) : ?>
+                <p><?php echo htmlspecialchars($success); ?><a href="login.php">Login here</a>.</p>
+            <?php endif; ?>
 
-        <?php if (!empty($success)) : ?>
-            <p><?php echo htmlspecialchars($success); ?><a href="login.php">Login here</a>.</p>
-        <?php endif; ?>
+            <section class = "register-desc">
+                <p>Loren ipsumlorem ipsum dolor sit amet consectetur adipiscing elit culpa adipiscing velit officia cumque quod in non pariatur.</p>
+            </section>
 
-        <form action ="" method = "POST">
-            <label for = "first_Name">First Name</label>
-            <input type = "text" id = "first_Name" name = "first_Name" required>
+            <div class = "register-input">
 
-            <label for = "last_Name">Last Name</label>
-            <input type = "text" id = "last_Name" name = "last_Name" required>
+                
 
-            <label for = "email">Email Address</label>
-            <input type = "email" id = "email" name = "email" required>
+                <form action ="" method = "POST">
+                    <label for = "first_Name">First Name</label>
+                    <input type = "text" id = "first_Name" name = "first_Name" required>
 
-            <label for = "password">Password</label>
-            <input type = "password" id = "password" name = "password" required>
+                    <label for = "last_Name">Last Name</label>
+                    <input type = "text" id = "last_Name" name = "last_Name" required>
 
-            <label for = "confirm_password">Confirm Password</label>
-            <input type = "password" id = "confirm_password" name = "confirm_password" required>
+                    <label for = "email">Email Address</label>
+                    <input type = "email" id = "email" name = "email" required>
 
-            <button type = "submit">Register</button>
-        </form>
-        <p>Already have an account? <a href = "login.php">Login here</a>.</p>
-        <h3> *this is a temporary layout </h3>
+                    <label for = "password">Password</label>
+                    <input type = "password" id = "password" name = "password" required>
+
+                    <label for = "confirm_password">Confirm Password</label>
+                    <input type = "password" id = "confirm_password" name = "confirm_password" required>
+
+                    <div class = "register-button">
+                        <button type = "submit">Register</button>
+                    </div>
+                    
+                </form>
+            </div>
+            
+            <p>Already have an account? <a href = "login.php">Login here</a>.</p>
+
+        </section>
+        <section class = "register-banner"></section>
     </main>
 </body>
 </html>

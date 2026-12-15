@@ -62,6 +62,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 
                 
                 <h1>Login</h1>
+                
                 <?php if (!empty($error)) : ?>
                     <p><?php echo htmlspecialchars($error); ?></p>
                 <?php endif; ?>

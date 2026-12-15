@@ -349,6 +349,7 @@ body {
     color: #3a4a6b;
 } 
 
+/* not in use yet
 .login-banner h2 { 
     font-size: 32px;
     margin-bottom: 15px;
@@ -359,9 +360,145 @@ body {
     line-height: 1.7;
     max-width: 400px;
 }
+*/
 
 
+/* register page */
 
+.register-content{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 100vh;
+    background-color: #f5f8fd;
+}
+
+.register-welcome {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    margin: 0;
+
+}
+
+.register-welcome h1 {
+    color: #3a4a6b;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.register-welcome > p {
+    color: #8491aa;
+    font-size: 15px;
+}
+
+.register-desc {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.register-desc > p {
+    color: #8491aa;
+    font-size: 15px;
+    width: 70%;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.register-input form{
+    display: flex;
+    flex-direction: column;
+}
+
+.register-input label {
+    color: #3a4a6b;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.register-input input {
+    width: 100%;
+    padding: 10px 100px;
+    margin-bottom: 20px;
+    border: 1px solid #d5def0;
+    border-radius: 15px;
+    background-color: white;
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+}
+
+.register-input p {
+    color:#8491aa;
+    font-size: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: end;
+    margin: 0;
+    margin-bottom: 20px;
+}
+
+.register-button {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.register-button button {
+    padding: 14px 80px;
+    border: none;
+    border-radius: 50px;
+    background-color: #3483cc; 
+    color: white;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.register-welcome a { 
+    color: #526f9e;
+    font-weight: 600;
+    text-decoration: none;
+} 
+
+.register-welcome a:hover { 
+    text-decoration: underline;
+} 
+
+.register-welcome .error-message { 
+    color: #c0392b;
+    background-color: #fdecea;
+    padding: 10px 15px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 400px;
+} 
+
+.register-welcome .success-message { 
+    color: #247a48;
+    background-color: #e6f5eb;
+    padding: 10px 15px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 400px;
+} 
+
+.register-banner {
+    background-color:#268bcd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    text-align: center;
+    color: #3a4a6b;
+}
 
 
 /* mobile layouts */
@@ -422,6 +559,20 @@ body {
 
     .college-logo img{
         width: 200%;
+    }
+
+    .register-content {
+        grid-template-columns: 1fr;
+
+    }
+
+    .register-welcome {
+        padding: 30px 20px;
+        min-height: 100vh;
+    }
+
+    .register-banner {
+        display: none;
     }
 
 }
